@@ -1,0 +1,101 @@
+<html lang="ko" class="pc" data-darktheme="true"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+    <link rel="shortcut icon" href="//t1.daumcdn.net/top/favicon.ico">
+    <title>Daum | 원하시는 페이지를 찾을 수가 없습니다.</title>
+    
+    <style>
+        body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,code,form,fieldset,legend,textarea,p,blockquote,th,td,input,select,button{margin:0;padding:0;}
+        body{-webkit-text-size-adjust:none;}
+        body,th,td,input,select,textarea,button{font-size:14px;line-height:1.5;font-family:-apple-system,'SF Pro Display','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#2B2D31;}
+        a{color:#333;text-decoration:none;}
+        a:active,a:hover{text-decoration:none;}
+        hr{display:none;}/* global */
+        .screen_out{overflow:hidden;position:absolute;width:0;height:0;line-height:0;text-indent:-9999px;}
+        :root{--text-primary:#000;--text-secondary:rgba(0,0,0,0.48);--text-white:#fff;--text-orange:#FF7008;--text-purple:#8673FF;--text-alpha-72:rgba(0,0,0,0.72);--bg-surface:#F2F4F7;--bg-slot:#FFF;--bg-sheet:#FFF;--bg-noimage:#F2F4F7;--bg-on-slot:#F2F4F7;--bg-blue:#5B92FE;--bg-divider-16:rgba(0,0,0,0.16);--bg-divider-8:rgba(0,0,0,0.08);--bg-divider-6:rgba(0,0,0,0.06);--bg-divider-4:rgba(0,0,0,0.04);--bg-feedback:#ECF0F7;--bg-on-feedback:#FFF;--color-title:#2B2D31;--color-contitle:#1B1C1F;--color-content:#2D2F36;--color-emph:#4881F7;}
+        :root[data-darktheme=true]{--text-primary:#FFF;--text-secondary:rgba(255,255,255,0.48);--text-alpha-72:rgba(255,255,255,0.72);--bg-surface:#141517;--bg-slot:#1C1E21;--bg-sheet:#2C2E33;--bg-noimage:#2C2E33;--bg-on-slot:#2C2E33;--bg-blue:#5B92FE;--bg-divider-16:rgba(255,255,255,0.16);--bg-divider-8:rgba(255,255,255,0.08);--bg-divider-6:rgba(255,255,255,0.06);--bg-divider-4:rgba(255,255,255,0.04);--bg-feedback:#2C2E33;--bg-on-feedback:#3D3F43;--color-title:rgba(255,255,255,0.88);--color-contitle:rgba(255,255,255,0.88);--color-content:rgba(255,255,255,0.88);--color-emph:#78A5FF;}
+        @font-face{font-family:'SF Pro Display';font-style:normal;font-weight:400;src:local("SF-Pro-Display-Regular"),url("//t1.daumcdn.net/media/common/font/SF-Pro-Display-Regular.woff") format("woff"),url("//t1.daumcdn.net/media/common/font/SF-Pro-Display-Regular.otf") format("opentype");unicode-range:U+0041-005A,U+0061-007A,U+0030-0039;}
+        @font-face{font-family:'SF Pro Display';font-style:normal;font-weight:500;src:local("SF-Pro-Display-Medium"),url("//t1.daumcdn.net/media/common/font/SF-Pro-Display-Medium.otf") format("opentype");unicode-range:U+0041-005A,U+0061-007A,U+0030-0039;}
+        @font-face{font-family:'SF Pro Display';font-style:normal;font-weight:700;src:local("SF-Pro-Display-Bold"),url("//t1.daumcdn.net/media/common/font/SF-Pro-Display-Bold.otf") format("opentype");unicode-range:U+0041-005A,U+0061-007A,U+0030-0039;}
+        html,body{width:100%;}
+        body{background-color:#F4F6FA;}
+        .doc-main:after{display:block;clear:both;content:'';}
+        .pc body,.pc th,.pc td,.pc input,.pc select,.pc textarea,.pc button{font-family:'SF Pro Display','Apple SD Gothic Neo','맑은 고딕','Malgun Gothic','돋움',dotum,sans-serif;}
+        .pc .container-doc{min-width:1100px;}
+        .pc .doc-header{height:56px;max-width:none;left:0;right:0;margin:0 auto;}
+        .pc .doc-main{width:1184px;margin:0 auto 0;}
+        .pc .main-content{float:left;width:808px;margin-right:16px;}
+        .wrap_error{display:flex;align-items:center;justify-content:center;height:100vh;min-height:400px;text-align:center;}
+        .wrap_error .inner_error{width:100%;text-align:center;}
+        .wrap_error .tit_error{display:block;font-size:20px;line-height:23px;color:var(--text-primary);}
+        .wrap_error .desc_error{padding-top:8px;line-height:18px;color:var(--text-secondary);}
+        .wrap_error .img_error{display:block;margin:16px auto 0;width:200px;height:170px;background-size:200px 170px;}
+        .wrap_error .img_error{background-image:url(https://t1.daumcdn.net/media/common/contentsview_2024/img_error.png);}
+        .wrap_error .img_error2{display:block;margin:16px auto 0;width:200px;height:170px;background-size:200px 170px;}
+        .wrap_error .img_error2{background-image:url(https://t1.daumcdn.net/media/common/contentsview_2024/img_error2.png);}
+        .wrap_error .group_btn{display:flex;max-width:320px;margin:16px auto 0;padding:0 20px;}
+        .wrap_error .group_btn .btn_g{flex:1;height:43px;border-radius:43px;line-height:43px;color:var(--text-alpha-72);background-color:var(--bg-divider-8);}
+        .wrap_error .group_btn .btn_g + .btn_g{margin-left:8px;}
+        .wrap_error .group_btn .btn_type2{color:var(--text-white);background-color:var(--bg-blue);}
+        .wrap_error .info_error{margin-top:25px;font-size:13px;line-height:18px;color:var(--text-secondary);}
+        .wrap_error .info_error .link_g{color:var(--color-emph);}/* 640이상 해상도 */
+        .pc .cont_etc{width:auto;}
+        .pc .type_etc .doc-header.floating ~ .doc-main{padding-top:0;}
+        .pc .cont_etc .main-content{float:none;width:640px;margin:0 auto;}
+        .pc .cont_etc .inner-main{margin-top:0;}
+        .pc .type_error .doc-header{height:0;}
+        :root[data-darktheme=true] body{background:var(--bg-surface);}
+    </style>
+</head>
+<body>
+<div class="container-doc type_error">
+    <header class="doc-header">
+        <h1 class="screen_out">다음</h1>
+    </header>
+    <hr>
+    <main class="doc-main cont_etc">
+        <section class="inner-main">
+            <div id="mainContent" class="main-content">
+                <div class="wrap_error">
+                    <div class="inner_error">
+                        <strong class="tit_error">페이지가 없어요</strong>
+                        <p class="desc_error">주소가 잘못되었거나 바뀐 것 같습니다.<br>다시 확인해주시겠어요?</p>
+                        <span class="img_error"></span>
+                        <div class="group_btn">
+                            <a id="btnBack" href="" class="btn_g">뒤로가기</a>
+                            <a href="https://daum.net/" class="btn_g btn_type2">다음 첫화면 가기</a>
+                        </div>
+                        <p class="info_error">
+                            <a href="https://cs.daum.net" class="link_g">고객센터</a>에 물어볼까요?
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+    <hr>
+</div>
+<script>
+  (function bindEventHandler() {
+    var backButton = document.getElementById('btnBack');
+    if (backButton) {
+      backButton.addEventListener('click', function (e) {
+        e.preventDefault();
+        history.back();
+      });
+    }
+
+    var darkModeMediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    if (darkModeMediaQuery.matches) {
+      document.documentElement.dataset.darktheme = true;
+    }
+    darkModeMediaQuery.addEventListener('change', function (e) {
+      document.documentElement.dataset.darktheme = e.matches;
+    });
+  })();
+</script>
+
+
+</body></html>

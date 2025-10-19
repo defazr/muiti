@@ -1,0 +1,16 @@
+# 다국어 뉴스 자동화 프로젝트 의존성
+
+# 웹 요청
+requests>=2.31.0
+
+# 환경 변수 관리
+python-dotenv>=1.0.0
+
+# 스케줄링
+schedule>=1.2.0
+
+# Claude API (Anthropic)
+anthropic>=0.40.0
+
+# 타입 힌팅
+typing-extensions>=4.8.0
